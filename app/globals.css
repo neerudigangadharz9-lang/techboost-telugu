@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #000000;
+  --color-neon: #39ff88;
+  --color-volt: #2f8cff;
+  --color-mist: #a9b4c2;
+  --font-sans: var(--font-anek), sans-serif;
+}
+
+body {
+  background: radial-gradient(60rem 30rem at 100% 0%, #2f8cff33, transparent 70%) #000;
+  color: #fff;
+}
+
+.glass {
+  background: rgb(255 255 255 / 0.06);
+  border: 1px solid rgb(255 255 255 / 0.12);
+  backdrop-filter: blur(14px);
+}
+
+:focus-visible { outline: 3px solid #39ff88; outline-offset: 3px; }
