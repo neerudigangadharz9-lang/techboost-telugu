@@ -1,0 +1,6 @@
+package.json
+tsconfig.json
+postcss.config.mjs
+app/layout.tsx
+app/globals.css
+app/page.tsx
